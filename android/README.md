@@ -23,10 +23,11 @@ already have.
 
 ```sh
 cd android
-./build.sh
+bash build.sh
 ```
 
-That writes `build/CloudTracks.apk`. The offline copy of the site is fetched from
+The script is stored without the executable bit, so run it with `bash` (or `chmod +x build.sh` once).
+It writes `build/CloudTracks.apk`. The offline copy of the site is fetched from
 https://cloudtracks.onrender.com/ during the build, so a fresh build always
 bundles the current site. Point it elsewhere with `SITE=https://... ./build.sh`.
 
@@ -50,7 +51,7 @@ over the current app, supply the keystore and raise `android:versionCode` in
 `AndroidManifest.xml`:
 
 ```sh
-KEYSTORE=/path/to/cloudtracks-signing.jks KEYSTORE_PASS=... ./build.sh
+KEYSTORE=/path/to/cloudtracks-signing.jks KEYSTORE_PASS=... bash build.sh
 ```
 
 `KEY_ALIAS` defaults to `cloudtracks`.
