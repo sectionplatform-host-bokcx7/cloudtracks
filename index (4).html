@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cloud Tracks — مسارات الكلاود</title>
+<meta name="description" content="كل مسارات الكلاود في مكان واحد: شهادات، تدريبات، وفاوتشرز مفتوحة — متحقق منها بتاريخ.">
+<meta name="theme-color" content="#06080e">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="CloudTracks">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<link rel="icon" href="./favicon-32.png" sizes="32x32">
+<link rel="stylesheet" href="./fonts.css">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<div class="app">
+  <header class="topbar" id="topbar">
+    <a class="brand" href="#/" aria-label="الرئيسية">
+      <img src="./final.svg" width="26" height="26" alt="" class="brand-mark">
+      <span class="brand-text">
+        <span class="brand-name">CLOUD TRACKS</span>
+        <span class="brand-sub">مسارات الكلاود</span>
+      </span>
+    </a>
+    <div class="topbar-actions">
+      <button class="icon-btn" id="install-btn" hidden aria-label="ثبّت التطبيق">ثبّت</button>
+      <button class="icon-btn" id="search-btn" aria-label="بحث">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="view" class="view" aria-live="polite"></main>
+
+  <nav class="tabbar" aria-label="التنقل">
+    <a class="tab" href="#/" data-tab="home">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z"/></svg>
+      <span>الرئيسية</span>
+    </a>
+    <a class="tab" href="#/vouchers" data-tab="vouchers">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V6a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1v3a2.5 2.5 0 0 0 0 6v3a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-3a2.5 2.5 0 0 0 0-6z"/><path d="M14 5v14" stroke-dasharray="2 3"/></svg>
+      <span>الفاوتشرز</span>
+    </a>
+    <a class="tab" href="#/saved" data-tab="saved">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h12a1 1 0 0 1 1 1v15l-7-4-7 4V5a1 1 0 0 1 1-1z"/></svg>
+      <span>المحفوظات</span>
+    </a>
+  </nav>
+</div>
+
+<div class="search-overlay" id="search-overlay" hidden>
+  <div class="search-head">
+    <div class="search-field">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input id="search-input" type="search" placeholder="دوّر على شهادة، تدريب، تراك، أو فاوتشر" autocomplete="off" enterkeyhint="search">
+    </div>
+    <button class="text-btn" id="search-close">إلغاء</button>
+  </div>
+  <div class="search-results" id="search-results"></div>
+</div>
+
+<script src="./data.js"></script>
+<script src="./app.js"></script>
+</body>
+</html>
